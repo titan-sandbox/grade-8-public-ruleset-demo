@@ -1,0 +1,21 @@
+{
+  "schemaVersion": "1.0",
+  "labId": "grade-8-public-ruleset-demo-lab",
+  "title": "Grade 8 Public Branch Protection Demo virtual lab",
+  "grade": 8,
+  "subject": "mathematics",
+  "template": "vlab-lab-template",
+  "sourceDoc": {
+    "driveFileId": "TEMPLATE-REPLACE-ON-PROVISION",
+    "approvedBy": "teacher-lead@cemastea.ac.ke",
+    "approvedAt": "2026-12-02"
+  },
+  "devTeam": "lab-devs",
+  "capabilities": {
+    "networkEgress": "none",
+    "downloads": false,
+    "audio": false,
+    "camera": false,
+    "microphone": false
+  }
+}

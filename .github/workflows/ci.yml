@@ -1,0 +1,17 @@
+name: Lab Security & Build CI
+
+on:
+  pull_request:
+    branches: [main]
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    # For production, pin to a full commit SHA instead of @main
+    uses: titan-sandbox/vlab-security-ci/.github/workflows/lab-verify.yml@main
+    with:
+      run_csp_smoke: false

@@ -1,0 +1,6 @@
+# Governance & security-sensitive files require Security Team review
+/.github/                  @titan-sandbox/security-reviewers
+/docs/lab.manifest.json    @titan-sandbox/security-reviewers
+/package.json              @titan-sandbox/security-reviewers
+/package-lock.json         @titan-sandbox/security-reviewers
+/index.html                @titan-sandbox/security-reviewers
